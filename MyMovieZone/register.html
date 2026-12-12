@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Tạo tài khoản MyMovieZone để khám phá và lưu phim yêu thích.">
+  <title>Đăng ký — MyMovieZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="register.js"></script>
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-visual" aria-label="MyMovieZone">
+      <a class="brand auth-brand" href="index.html" aria-label="MyMovieZone trang chủ">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>my<span class="brand-accent">movie</span>zone</span>
+      </a>
+      <div class="auth-visual-copy">
+        <p class="auth-eyebrow"><span></span> BẮT ĐẦU HÀNH TRÌNH CỦA BẠN</p>
+        <h1>Chuyện hay<br>bắt đầu từ<br><em>một tài khoản.</em></h1>
+        <p class="auth-visual-description">Tạo danh sách yêu thích, khám phá phim mới và tận hưởng thế giới điện ảnh theo cách của bạn.</p>
+        <div class="auth-visual-stats"><span>✦</span> Miễn phí đăng ký <i></i> Luôn có phim hay</div>
+      </div>
+      <p class="auth-visual-footer">TỐI ƯU CHO NHỮNG NGƯỜI YÊU ĐIỆN ẢNH</p>
+    </section>
+
+    <section class="auth-panel auth-panel-register">
+      <a class="brand auth-mobile-brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>my<span class="brand-accent">movie</span>zone</span>
+      </a>
+      <div class="auth-card auth-card-register">
+        <a class="auth-back-link" href="index.html"><span>←</span> Về trang chủ</a>
+        <div class="auth-card-heading">
+          <span class="auth-card-icon">✦</span>
+          <p class="auth-overline">THAM GIA CỘNG ĐỒNG YÊU PHIM</p>
+          <h2>Tạo tài khoản</h2>
+          <p class="auth-subtitle">Điền thông tin để bắt đầu khám phá ngay hôm nay.</p>
+        </div>
+
+        <form id="register-form" class="auth-form">
+          <div class="auth-form-grid">
+            <div class="auth-field">
+              <label for="register-username">Tên người dùng</label>
+              <div class="auth-input-wrap"><span aria-hidden="true">♙</span><input id="register-username" name="username" type="text" placeholder="Nguyễn Văn A" autocomplete="name" required></div>
+            </div>
+            <div class="auth-field">
+              <label for="register-phone">Số điện thoại</label>
+              <div class="auth-input-wrap"><span aria-hidden="true">⌕</span><input id="register-phone" name="phone" type="tel" placeholder="09xx xxx xxx" autocomplete="tel" required></div>
+            </div>
+            <div class="auth-field auth-field-full">
+              <label for="register-email">Địa chỉ email</label>
+              <div class="auth-input-wrap"><span aria-hidden="true">✉</span><input id="register-email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required></div>
+            </div>
+            <div class="auth-field auth-field-full">
+              <label for="register-address">Địa chỉ</label>
+              <div class="auth-input-wrap"><span aria-hidden="true">⌖</span><input id="register-address" name="address" type="text" placeholder="Quận, thành phố" autocomplete="street-address" required></div>
+            </div>
+            <div class="auth-field">
+              <label for="register-password">Mật khẩu</label>
+              <div class="auth-input-wrap"><span aria-hidden="true">⌑</span><input id="register-password" name="password" type="password" placeholder="Tối thiểu 6 ký tự" minlength="6" autocomplete="new-password" required><button class="password-toggle" type="button" data-toggle-password="register-password" aria-label="Hiện mật khẩu">Hiện</button></div>
+            </div>
+            <div class="auth-field">
+              <label for="register-confirm-password">Nhập lại mật khẩu</label>
+              <div class="auth-input-wrap"><span aria-hidden="true">⌑</span><input id="register-confirm-password" name="confirmPassword" type="password" placeholder="Nhập lại mật khẩu" minlength="6" autocomplete="new-password" required><button class="password-toggle" type="button" data-toggle-password="register-confirm-password" aria-label="Hiện mật khẩu">Hiện</button></div>
+            </div>
+          </div>
+          <p class="auth-role-note"><span>●</span> Vai trò tài khoản mới: <strong>Client</strong></p>
+          <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+          <button class="auth-submit" type="submit"><span>Tạo tài khoản</span><span aria-hidden="true">→</span></button>
+        </form>
+
+        <div class="auth-divider"><span></span><small>AN TOÀN & RIÊNG TƯ</small><span></span></div>
+        <p class="auth-switch">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+      </div>
+      <p class="auth-legal">Tài khoản tự đăng ký mặc định là Client. Vai trò Admin chỉ được cấp bởi quản trị viên.</p>
+    </section>
+  </main>
+</body>
+</html>

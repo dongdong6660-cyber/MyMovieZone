@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Đăng nhập MyMovieZone để tiếp tục khám phá thế giới phim.">
+  <title>Đăng nhập — MyMovieZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="login.js"></script>
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-visual" aria-label="MyMovieZone">
+      <a class="brand auth-brand" href="index.html" aria-label="MyMovieZone trang chủ">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>my<span class="brand-accent">movie</span>zone</span>
+      </a>
+      <div class="auth-visual-copy">
+        <p class="auth-eyebrow"><span></span> MỞ RA THẾ GIỚI ĐIỆN ẢNH</p>
+        <h1>Mỗi bộ phim<br>là một <em>hành trình.</em></h1>
+        <p class="auth-visual-description">Tiếp tục câu chuyện bạn đang xem. Khám phá những thế giới mới đang chờ bạn.</p>
+        <div class="auth-visual-stats"><span>✦</span> Tuyển chọn phim đặc sắc <i></i> Cập nhật mỗi ngày</div>
+      </div>
+      <p class="auth-visual-footer">TỐI ƯU CHO NHỮNG NGƯỜI YÊU ĐIỆN ẢNH</p>
+    </section>
+
+    <section class="auth-panel">
+      <a class="brand auth-mobile-brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>my<span class="brand-accent">movie</span>zone</span>
+      </a>
+      <div class="auth-card">
+        <a class="auth-back-link" href="index.html"><span>←</span> Về trang chủ</a>
+        <div class="auth-card-heading">
+          <span class="auth-card-icon">◒</span>
+          <p class="auth-overline">CHÀO MỪNG TRỞ LẠI</p>
+          <h2>Đăng nhập</h2>
+          <p class="auth-subtitle">Đăng nhập để tiếp tục hành trình điện ảnh của bạn.</p>
+        </div>
+
+        <form id="login-form" class="auth-form">
+          <div class="auth-field">
+            <label for="login-email">Địa chỉ email</label>
+            <div class="auth-input-wrap"><span aria-hidden="true">✉</span><input id="login-email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required></div>
+          </div>
+          <div class="auth-field">
+            <div class="auth-label-row"><label for="login-password">Mật khẩu</label><button class="auth-text-button" type="button" id="forgot-password">Quên mật khẩu?</button></div>
+            <div class="auth-input-wrap"><span aria-hidden="true">⌑</span><input id="login-password" name="password" type="password" placeholder="Nhập mật khẩu" autocomplete="current-password" required><button class="password-toggle" type="button" data-toggle-password="login-password" aria-label="Hiện mật khẩu">Hiện</button></div>
+          </div>
+          <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+          <button class="auth-submit" type="submit"><span>Đăng nhập</span><span aria-hidden="true">→</span></button>
+        </form>
+
+        <div class="auth-divider"><span></span><small>AN TOÀN & RIÊNG TƯ</small><span></span></div>
+        <p class="auth-switch">Chưa có tài khoản? <a href="register.html">Tạo tài khoản</a></p>
+      </div>
+      <p class="auth-legal">Tiếp tục đồng nghĩa với việc bạn đồng ý với <a href="#terms">Điều khoản sử dụng</a> và <a href="#privacy">Chính sách riêng tư</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0d">
+    <meta name="description" content="Quản trị danh mục phim MyMovieZone.">
+    <title>Quản trị — MyMovieZone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="admin.js"></script>
+  </head>
+  <body class="admin-page">
+    <main class="admin-shell">
+      <header class="admin-header">
+        <a class="brand admin-brand" href="index.html" aria-label="MyMovieZone trang chủ">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>my<span class="brand-accent">movie</span>zone</span>
+        </a>
+        <div class="admin-header-right">
+          <span class="admin-user" id="admin-user"></span>
+          <a class="admin-header-link" href="index.html">Xem website</a>
+          <button class="admin-header-link" id="sign-out" type="button">Đăng xuất</button>
+        </div>
+      </header>
+
+      <section class="admin-content" id="admin-app" hidden>
+        <div class="admin-page-heading">
+          <div>
+            <p class="section-kicker">QUẢN LÝ NỘI DUNG</p>
+            <h1>Danh mục phim</h1>
+            <p class="admin-description">Thêm, chỉnh sửa và cập nhật phim trên website.</p>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-button secondary" id="seed-samples" type="button">Nạp 5 phim mẫu</button>
+            <button class="admin-button primary" id="add-movie" type="button"><span>＋</span> Thêm phim</button>
+          </div>
+        </div>
+
+        <div class="admin-stats">
+          <article class="admin-stat-card">
+            <span>Tổng số phim</span>
+            <strong id="movie-count">—</strong>
+          </article>
+          <article class="admin-stat-card">
+            <span>Bộ sưu tập</span>
+            <strong>Firestore</strong>
+          </article>
+        </div>
+
+        <p class="admin-notice" id="admin-notice" role="status" aria-live="polite"></p>
+
+        <section class="admin-form-panel" id="movie-form-panel" hidden>
+          <div class="admin-form-heading">
+            <div>
+              <p class="section-kicker">THÔNG TIN PHIM</p>
+              <h2 id="movie-form-title">Thêm phim mới</h2>
+            </div>
+            <button class="admin-icon-button" id="cancel-form" type="button" aria-label="Đóng biểu mẫu">×</button>
+          </div>
+          <form id="movie-form" class="admin-form">
+            <label class="admin-field">
+              <span>Tên phim</span>
+              <input name="Name" type="text" maxlength="160" required>
+            </label>
+            <label class="admin-field">
+              <span>URL poster</span>
+              <input name="Image" type="url" maxlength="2048" placeholder="https://..." required>
+            </label>
+            <label class="admin-field">
+              <span>Thời lượng</span>
+              <input name="Runtime" type="text" maxlength="80" placeholder="148 minutes" required>
+            </label>
+            <label class="admin-field">
+              <span>Ngày phát hành</span>
+              <input name="release" type="text" maxlength="80" placeholder="July 16, 2010" required>
+            </label>
+            <label class="admin-field full">
+              <span>Mô tả</span>
+              <textarea name="information" rows="4" maxlength="2000" required></textarea>
+            </label>
+            <div class="admin-form-actions">
+              <button class="admin-button secondary" id="cancel-form-bottom" type="button">Hủy</button>
+              <button class="admin-button primary" id="save-movie" type="submit">Lưu phim</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="admin-table-panel" aria-label="Danh sách phim">
+          <div class="admin-table-heading">
+            <div>
+              <h2>Tất cả phim</h2>
+              <p>Các phim hiển thị trong bộ sưu tập trên website.</p>
+            </div>
+            <button class="admin-icon-button" id="refresh-movies" type="button" aria-label="Tải lại danh sách">↻</button>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th scope="col">Phim</th>
+                  <th scope="col">Ngày phát hành</th>
+                  <th scope="col">Thời lượng</th>
+                  <th scope="col">Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="movie-rows">
+                <tr><td class="admin-table-message" colspan="4">Đang tải phim...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="admin-access-state" id="admin-access-state" role="status" aria-live="polite">
+        <p class="section-kicker">MYMOVIEZONE ADMIN</p>
+        <h1>Đang xác minh quyền truy cập...</h1>
+        <p>Vui lòng đợi trong giây lát.</p>
+        <a class="admin-button secondary" href="index.html">Về trang chủ</a>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0d">
+    <meta name="description" content="Khám phá những bộ phim và series nổi bật tại MyMovieZone.">
+    <title>MyMovieZone — Phim hay mỗi ngày</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="home-auth.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Điều hướng chính">
+        <a class="brand" href="#" aria-label="MyMovieZone trang chủ">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>my<span class="brand-accent">movie</span>zone</span>
+        </a>
+        <div class="sidebar-label">MENU</div>
+        <nav class="side-nav">
+          <a class="side-link active" href="#home" data-nav="home"><span class="nav-icon">⌂</span> Trang chủ</a>
+          <a class="side-link" href="#movies" data-nav="movies"><span class="nav-icon">▣</span> Phim lẻ</a>
+          <a class="side-link" href="#series" data-nav="series"><span class="nav-icon">▤</span> Phim bộ</a>
+          <a class="side-link" href="#favorites" data-nav="favorites"><span class="nav-icon">♡</span> Yêu thích</a>
+        </nav>
+        <div class="sidebar-label genre-label">THỂ LOẠI</div>
+        <nav class="side-nav genre-nav">
+          <a class="side-link" href="#genre-hanh-dong" data-genre="Hành động"><span class="genre-dot red"></span> Hành động</a>
+          <a class="side-link" href="#genre-vien-tuong" data-genre="Viễn tưởng"><span class="genre-dot violet"></span> Viễn tưởng</a>
+          <a class="side-link" href="#genre-tam-ly" data-genre="Tâm lý"><span class="genre-dot blue"></span> Tâm lý</a>
+          <a class="side-link" href="#genre-hoat-hinh" data-genre="Hoạt hình"><span class="genre-dot yellow"></span> Hoạt hình</a>
+          <a class="side-link" href="#genre-kinh-di" data-genre="Kinh dị"><span class="genre-dot green"></span> Kinh dị</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="promo-card">
+            <div class="promo-glow"></div>
+            <span class="promo-icon">✦</span>
+            <p class="promo-title">Thế giới điện ảnh<br>trong tầm tay.</p>
+            <p class="promo-copy">Khám phá phim mới mỗi ngày.</p>
+            <a class="text-button" href="register.html">Tham gia ngay <span>→</span></a>
+          </div>
+          <div class="sidebar-foot">© 2025 MyMovieZone</div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="home">
+        <header class="topbar">
+          <button class="mobile-menu icon-button" type="button" aria-label="Mở menu" data-action="toggle-menu">☰</button>
+          <div class="breadcrumb"><span>Khám phá</span><span class="crumb-separator">/</span><strong>Trang chủ</strong></div>
+          <div class="topbar-actions">
+            <label class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="search-input" type="search" placeholder="Tìm phim, diễn viên..." autocomplete="off" aria-label="Tìm phim, diễn viên">
+              <kbd>⌘ K</kbd>
+            </label>
+            <button class="icon-button notification-button" type="button" aria-label="Thông báo"><span>♧</span><i></i></button>
+            <div id="account-area" class="account-area">
+              <a class="login-button" href="login.html">Đăng nhập</a>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero" aria-label="Phim nổi bật">
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <div class="eyebrow"><span class="live-dot"></span> PHIM NỔI BẬT <span class="eyebrow-line"></span> TUẦN NÀY</div>
+            <h1>THE<br><span>BATMAN</span></h1>
+            <div class="hero-meta"><span class="rating-star">★</span> 8.6 <span class="meta-divider">|</span> 2022 <span class="meta-divider">|</span> 2 giờ 56 phút <span class="meta-divider">|</span> <span class="age-badge">16+</span></div>
+            <p class="hero-description">Khi màn đêm buông xuống Gotham, một biểu tượng mới trỗi dậy. Batman bước vào cuộc chiến chống lại thế lực đang đe dọa thành phố.</p>
+            <div class="hero-buttons">
+              <button class="primary-button" type="button" data-movie="The Batman"><span class="play-icon">▶</span> Xem ngay</button>
+              <button class="secondary-button" type="button" data-movie="The Batman"><span>＋</span> Chi tiết</button>
+            </div>
+            <div class="hero-pagination"><span class="pagination-active"></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="hero-caption"><span class="caption-bar"></span> ĐANG ĐƯỢC QUAN TÂM</div>
+        </section>
+
+        <section class="content-section trending-section" id="movies">
+          <div class="section-heading">
+            <div><p class="section-kicker">TUYỂN CHỌN DÀNH CHO BẠN</p><h2>Phim thịnh hành <span class="heading-spark">✦</span></h2></div>
+            <button class="view-all" type="button" data-action="show-all">Xem tất cả <span>→</span></button>
+          </div>
+          <div class="filter-row">
+            <button class="filter-chip selected" type="button" data-filter="Tất cả">Tất cả</button>
+            <button class="filter-chip" type="button" data-filter="Phim lẻ">Phim lẻ</button>
+            <button class="filter-chip" type="button" data-filter="Phim bộ">Phim bộ</button>
+            <span class="filter-separator"></span>
+            <button class="filter-chip subtle" type="button" data-filter="2025">2025</button>
+            <button class="filter-chip subtle" type="button" data-filter="2024">2024</button>
+            <button class="filter-chip subtle" type="button" data-filter="2023">2023</button>
+            <button class="filter-chip subtle" type="button" data-filter="2022">2022</button>
+            <button class="sort-button" type="button">Mới nhất <span>⌄</span></button>
+          </div>
+          <div class="movie-grid" id="movie-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="content-section continue-section" id="series">
+          <div class="section-heading compact-heading">
+            <div><p class="section-kicker">XEM TIẾP TỪ NƠI BẠN DỪNG LẠI</p><h2>Tiếp tục xem <span class="heading-spark">↗</span></h2></div>
+            <a class="view-all" href="login.html">Lịch sử xem <span>→</span></a>
+          </div>
+          <div class="continue-card">
+            <div class="continue-art"></div>
+            <div class="continue-info"><span class="continue-tag">PHIM BỘ <span>•</span> TẬP 04</span><h3>House of the Dragon</h3><p>Mùa 2 · Tập 4 — A Dance of Dragons</p><div class="progress-track"><span></span></div><small>Còn 32 phút</small></div>
+            <button class="continue-play" type="button" data-movie="House of the Dragon" aria-label="Tiếp tục xem">▶</button>
+          </div>
+        </section>
+
+        <footer class="page-footer"><span>© 2026 MyMovieZone</span><span>Điện ảnh dành cho mọi khoảnh khắc.</span></footer>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+      <section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="Đóng" data-action="close-modal">×</button>
+        <div id="modal-content"></div>
+      </section>
+    </div>
+  </body>
+</html>
